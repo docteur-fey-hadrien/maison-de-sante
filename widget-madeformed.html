@@ -33,7 +33,6 @@
     box-sizing: border-box;
   }
 
-
   /* ALERTES */
   .msp-alert {
     padding: 12px 16px;
@@ -48,34 +47,6 @@
     color: var(--msp-red);
     border: 1px solid #fecaca;
     text-align: center;
-  }
-  .msp-alert-samedi {
-    background-color: var(--msp-amber-soft);
-    border: 2px solid #fcd34d;
-    border-radius: var(--msp-radius);
-    padding: 16px;
-    text-align: center;
-    margin-bottom: 24px;
-  }
-  .msp-samedi-title {
-    display: block;
-    font-size: 16px;
-    font-weight: 800;
-    color: var(--msp-amber);
-    margin-bottom: 6px;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-  }
-  .msp-btn-samedi {
-    background-color: var(--msp-amber);
-    color: #ffffff !important;
-    padding: 8px 18px;
-    border-radius: 25px;
-    text-decoration: none !important;
-    font-weight: 700;
-    font-size: 13px;
-    display: inline-block;
-    margin-top: 6px;
   }
 
   /* GUIDE CONTACT - 2 CABINETS SEPARES */
@@ -169,23 +140,6 @@
     flex: 1 1 100%;
   }
 
-  /* BADGES */
-  .msp-badge {
-    display: inline-block;
-    padding: 2px 8px;
-    font-size: 11px;
-    font-weight: 700;
-    border-radius: 4px;
-    margin-bottom: 6px;
-    text-transform: uppercase;
-  }
-  .msp-badge-cab1 { background: #e2e8f0; color: #334155; }
-  .msp-badge-cab2 { background: var(--msp-secondary-soft); color: var(--msp-secondary); }
-  .msp-badge-ipa { background: var(--msp-accent-soft); color: var(--msp-accent); }
-  .msp-badge-asalee { background: var(--msp-green-soft); color: var(--msp-green); }
-  .msp-badge-doctolib { background: var(--msp-green-soft); color: var(--msp-green); }
-  .msp-badge-paramed { background: #f1f5f9; color: #475569; }
-
   .msp-title {
     font-size: 16px;
     font-weight: 700;
@@ -267,29 +221,32 @@
     text-decoration: underline;
   }
 
-  /* LISTE D'ATTENTE NOUVEAUX PATIENTS */
+  /* LISTE D'ATTENTE & NOUVEAUX PATIENTS */
   .msp-waitlist-box {
-    background-color: var(--msp-green-soft);
-    border-left: 5px solid var(--msp-green);
-    border-radius: 6px;
-    padding: 14px;
-    margin: 24px 0 16px 0;
-    text-align: center;
-  }
-  .msp-waitlist-box p {
-    font-size: 13px;
-    color: #14532d;
-    margin: 0 0 10px 0;
+    background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%);
+    border: 2px solid #38bdf8;
+    border-left: 6px solid #0284c7;
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin: 26px 0 16px 0;
+    text-align: left;
+    box-shadow: 0 4px 16px rgba(2, 132, 199, 0.08);
   }
   .msp-btn-waitlist {
-    background: var(--msp-green);
+    background: #0284c7;
     color: #ffffff !important;
-    padding: 6px 16px;
-    border-radius: 20px;
-    font-size: 12px;
-    font-weight: 700;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 800;
     text-decoration: none !important;
     display: inline-block;
+    box-shadow: 0 3px 10px rgba(2, 132, 199, 0.25);
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .msp-btn-waitlist:hover {
+    background: #0369a1 !important;
+    transform: translateY(-1px);
   }
 
   .msp-footer-note {
@@ -309,16 +266,8 @@
     PORT DU MASQUE OBLIGATOIRE EN CAS DE SYMPTOMES RESPIRATOIRES (FIEVRE, TOUX, RHUME)
   </div>
 
-  <!-- URGENCES SAMEDI MATIN -->
-  <div class="msp-alert-samedi">
-    <span class="msp-samedi-title">Urgences du Samedi Matin (8h00 - 12h00)</span>
-    <p style="font-size: 13px; margin: 0 0 8px 0; color: #78350f;">
-      Un medecin generaliste assure uniquement les soins urgents ne pouvant attendre le lundi. Aucun certificat ni renouvellement.
-    </p>
-    <a href="https://www.maisondesante-polliat.fr/1961/planning-medecin-samedi" target="_blank" class="msp-btn-samedi">
-      Consulter le planning de garde du samedi
-    </a>
-  </div>
+  <!-- SECTION 1 : MEDECINS GENERALISTES -->
+  <div class="msp-section-heading">1. Medecins Generalistes de Polliat (10 rue de l'Iragnon)</div>
 
   <!-- GUIDE CONTACT : DEUX CABINETS SEPARES -->
   <div class="msp-contact-split">
@@ -329,7 +278,7 @@
       <a href="tel:0474304020" class="msp-phone-big" style="color: var(--msp-primary);">04 74 30 40 20</a>
       <span class="msp-contact-desc">
         Secretariat : Valentine et Oceane (du lundi au vendredi, 8h-12h et 14h-17h)<br>
-        Prise de rendez-vous et contact en ligne ci-dessous.
+        Prise de rendez-vous et contact en ligne ci-dessous. <em>(Drs Bernabeu-Brule, Charton, Piza, Potrel : ne prennent plus de nouveaux patients)</em>
       </span>
     </div>
 
@@ -338,8 +287,8 @@
       <span class="msp-contact-label" style="color: var(--msp-secondary);">Cabinet Dr FEY et son equipe</span>
       <a href="tel:0428360070" class="msp-phone-big" style="color: var(--msp-secondary);">04 28 36 00 70</a>
       <span class="msp-contact-desc">
-        Jennifer (assistante medicale) &amp; internes en medecine<br>
-        Prise de rendez-vous et contact : <a href="https://drfeyhadrien.fr" target="_blank" style="color: var(--msp-secondary); font-weight: 700; text-decoration: underline;">drfeyhadrien.fr</a>
+        Jennifer (assistante medicale), Dr Eva HENRY (Dr Junior) &amp; internes<br>
+        Site officiel du cabinet : <a href="https://drfeyhadrien.fr" target="_blank" style="color: var(--msp-secondary); font-weight: 700; text-decoration: underline;">drfeyhadrien.fr</a>
       </span>
     </div>
 
@@ -351,9 +300,6 @@
     En cas d'urgence vitale immediate, composez le <a href="tel:15" style="color: var(--msp-red); font-weight: 800;">15 (SAMU)</a>.
   </div>
 
-  <!-- SECTION 1 : MEDECINS GENERALISTES -->
-  <div class="msp-section-heading">1. Medecins Generalistes de Polliat (10 rue de l'Iragnon)</div>
-
   <div class="msp-grid-2col">
 
     <!-- Dr Fey -->
@@ -362,13 +308,14 @@
       <span class="msp-subtitle">Medecin generaliste • Maitre de stage universitaire</span>
       <div class="msp-details">
         <p>Assistante medicale : <strong>Jennifer</strong></p>
-        <p>Encadrement universitaire : <strong>Internes en medecine generale</strong> (accueillis et encadres exclusivement par le Dr Fey au sein de la MSP)</p>
+        <p>Medecin en formation avancee : <strong>Dr Eva HENRY</strong> (Interne Dr Junior - 10e annee)</p>
+        <p>Encadrement universitaire : <strong>Internes en medecine generale</strong></p>
         <p>Binome de soins : <strong>M. Davide Dos Reis</strong> (Infirmier en Pratique Avancee - IPA)</p>
         <p>Ligne directe cabinet : <a href="tel:0428360070">04 28 36 00 70</a></p>
       </div>
       <div class="msp-actions">
-        <a href="https://drfeyhadrien.fr" target="_blank" class="msp-btn msp-btn-secondary">Prendre RDV</a>
-        <a href="https://rdv.caresquad.fr/maisondesante-polliat/book?motif=3932f655-f539-4fcf-9ba2-949d58ef036e" target="_blank" class="msp-btn msp-btn-light">Laisser un message</a>
+        <a href="https://drfeyhadrien.fr" target="_blank" class="msp-btn msp-btn-secondary">Site &amp; Prendre RDV</a>
+        <a href="https://rdv.caresquad.fr/maisondesante-polliat/book?motif=aeeb83c4-c17f-4ec3-8b20-be692a07656e" target="_blank" class="msp-btn msp-btn-light">Laisser un message</a>
       </div>
     </div>
 
@@ -378,6 +325,7 @@
       <span class="msp-subtitle">Medecin generaliste</span>
       <div class="msp-details">
         <p>Secretariat : <a href="tel:0474304020">04 74 30 40 20</a></p>
+        <p style="color: #b91c1c; font-size: 12px; font-weight: 700; margin-top: 3px;">⛔ Ne prend plus de nouveaux patients</p>
       </div>
       <div class="msp-actions">
         <a href="https://docteur-bernabeu-brule.sante.pro/rdv" target="_blank" class="msp-btn msp-btn-primary">Prendre RDV</a>
@@ -391,6 +339,7 @@
       <span class="msp-subtitle">Medecin generaliste</span>
       <div class="msp-details">
         <p>Secretariat : <a href="tel:0474304020">04 74 30 40 20</a></p>
+        <p style="color: #b91c1c; font-size: 12px; font-weight: 700; margin-top: 3px;">⛔ Ne prend plus de nouveaux patients</p>
       </div>
       <div class="msp-actions">
         <a href="https://docteur-charton.sante.pro/rdv" target="_blank" class="msp-btn msp-btn-primary">Prendre RDV</a>
@@ -404,6 +353,7 @@
       <span class="msp-subtitle">Medecin generaliste</span>
       <div class="msp-details">
         <p>Secretariat : <a href="tel:0474304020">04 74 30 40 20</a></p>
+        <p style="color: #b91c1c; font-size: 12px; font-weight: 700; margin-top: 3px;">⛔ Ne prend plus de nouveaux patients</p>
       </div>
       <div class="msp-actions">
         <a href="https://docteur-piza.sante.pro/rdv" target="_blank" class="msp-btn msp-btn-primary">Prendre RDV</a>
@@ -417,6 +367,7 @@
       <span class="msp-subtitle">Medecin generaliste</span>
       <div class="msp-details">
         <p>Secretariat : <a href="tel:0474304020">04 74 30 40 20</a></p>
+        <p style="color: #b91c1c; font-size: 12px; font-weight: 700; margin-top: 3px;">⛔ Ne prend plus de nouveaux patients</p>
       </div>
       <div class="msp-actions">
         <a href="https://potrel.sante.pro/rdv" target="_blank" class="msp-btn msp-btn-primary">Prendre RDV</a>
@@ -518,12 +469,33 @@
     </tbody>
   </table>
 
-  <!-- NOUVEAUX PATIENTS -->
+  <!-- NOUVEAUX PATIENTS : ANNONCE & SITUATION DU CABINET -->
   <div class="msp-waitlist-box">
-    <p><strong>Nouveaux patients :</strong> Les medecins generalistes ne prennent pas de nouveaux patients en acces direct actuellement.</p>
-    <a href="https://www.maisondesante-polliat.fr/2818/nouveaux-patients-demande-de-medecin-traitant" target="_blank" class="msp-btn-waitlist">
-      Demande d'inscription sur la liste d'attente
-    </a>
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px;">
+      <div style="flex: 1; min-width: 280px;">
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+          <span style="background: #0284c7; color: white; font-size: 11px; font-weight: 800; padding: 2px 8px; border-radius: 12px; text-transform: uppercase;">
+            Information Patientèle
+          </span>
+          <strong style="color: #0369a1; font-size: 15px;">Nouveaux Patients : Situation des médecins du cabinet</strong>
+        </div>
+        <p style="font-size: 13.5px; color: #b91c1c; font-weight: 700; margin: 0 0 6px 0; line-height: 1.45;">
+          ⛔ Les autres médecins généralistes du cabinet (Drs Bernabeu-Brule, Charton, Piza, Potrel) ont atteint leur capacité maximale et ne prennent actuellement plus de nouveaux patients.
+        </p>
+        <p style="font-size: 13.5px; color: #1e293b; margin: 0 0 6px 0; line-height: 1.55;">
+          Seul le cabinet du <strong>Dr FEY Hadrien</strong> prépare une réouverture progressive sur liste d'attente (places limitées) grâce au renfort de l'équipe (arrivée du <strong>Dr Junior Eva HENRY</strong> et de l'Infirmier en Pratique Avancée <strong>Davide DOS REIS</strong>). L'accueil des personnes retenues sera annoncé <strong>fin novembre</strong>.
+        </p>
+        <p style="font-size: 12.5px; color: #475569; margin: 0; line-height: 1.45;">
+          👉 Pour découvrir le cabinet et déposer votre candidature, rendez-vous sur le site officiel du Dr Fey, puis cliquez sur l'onglet <strong>« Nouveaux Patients »</strong> :
+        </p>
+      </div>
+      <div style="text-align: center;">
+        <a href="https://drfeyhadrien.fr" target="_blank" class="msp-btn-waitlist">
+          Visiter le site drfeyhadrien.fr ➔
+        </a>
+        <span style="display: block; font-size: 11px; color: #64748b; margin-top: 5px;">(Cliquez sur l'onglet « Nouveaux Patients »)</span>
+      </div>
+    </div>
   </div>
 
   <div class="msp-footer-note">
